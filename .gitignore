@@ -6,3 +6,7 @@ node_modules/
 temp_model.pth
 dist/
 *.log
+
+# Ignore large files
+temp_model.pth
+uploads/
