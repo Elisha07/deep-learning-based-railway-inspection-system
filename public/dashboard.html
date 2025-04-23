@@ -90,7 +90,10 @@
             background-color: green;
             box-shadow: 0 0 15px rgba(0, 255, 0, 0.7);
         }
-
+        .flashlight.orange {
+            background-color: orange;
+            box-shadow: 0 0 15px rgba(255, 165, 0.7);
+        }
         /* Footer styling */
         .footer {
             background: #0077b6;
@@ -143,8 +146,10 @@ document.addEventListener("DOMContentLoaded", function () {
         sectionCard.classList.add("section-card");
 
         // Determine if the section is critical (5 or more faults)
-        const isCritical = section.faults >= 5;
-        const color = isCritical ? "red" : "green"; // Set flashlight color
+        const color =
+        section.faults > 5 ? "red" :
+        section.faults >= 1 ? "orange" :
+        "green";
 
         // Inject HTML content into the card
         sectionCard.innerHTML = `
