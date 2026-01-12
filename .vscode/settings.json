@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "undefined/subscriptions/4c023174-9989-4fec-9f04-7e11a234e3c9/resourceGroups/appsvc_linux_uaenorth_basic/providers/Microsoft.Web/sites/drona",
+    "appService.deploySubpath": "."
+}
